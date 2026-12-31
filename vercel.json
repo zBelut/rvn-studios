@@ -1,0 +1,4 @@
+{
+  "buildCommand": "unzip -oq rvn-studio.zip",
+  "outputDirectory": "rvn-studio"
+}
